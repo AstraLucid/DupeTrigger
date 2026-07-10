@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "dupetrigger",
+	"version": "${version}",
+	"name": "DupeTrigger",
+	"description": "Adds a keybind to dupe the items you're holding!",
+	"authors": [
+		"AstraLucid"
+	],
+	"contact": {},
+	"license": "CC0-1.0",
+	"icon": "assets/dupetrigger/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"lucid.dupetrigger.DupeTrigger"
+		],
+		"client": [
+			"lucid.dupetrigger.DupeTriggerClient"
+		]
+	},
+	"mixins": [
+		"dupetrigger.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
