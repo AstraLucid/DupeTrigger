@@ -1,3 +1,4 @@
+This mod is also available on [Modrinth](https://modrinth.com/mod/dupetrigger)
 
 # Dupe Trigger
 
