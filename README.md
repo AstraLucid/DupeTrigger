@@ -15,11 +15,6 @@ This mod allows you to double the count of the item you're currently holding wit
 -   **Exact count tooltip** - hover over any item with a shortened count (1K and above) to see a tooltip that shows the exact item count.
 -   **Auto-scaling text** - the count label shrinks to fit within the slot, so even something like `999M` stays within the slot.
 
-## Requirements
-
--   Minecraft version: `26.2`
--   Fabric Api
-
 ## Usage
 
 1.  Hold the item you want to duplicate.
