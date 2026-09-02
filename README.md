@@ -1,3 +1,5 @@
+This mod is also available on [Modrinth](https://modrinth.com/mod/dupetrigger)
+
 # Dupe Trigger
 
 This mod allows you to double the count of the item you're currently holding with a single keybind.
