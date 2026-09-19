@@ -8,7 +8,6 @@ import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.resources.Identifier;
 import com.mojang.blaze3d.platform.InputConstants;
-import org.lwjgl.glfw.GLFW;
 
 public class DupeTriggerClient implements ClientModInitializer {
     public static final KeyMapping.Category DUPE_CATEGORY = KeyMapping.Category.register(
@@ -22,8 +21,8 @@ public class DupeTriggerClient implements ClientModInitializer {
     public void onInitializeClient() {
         dupeKeyMapping = KeyMappingHelper.registerKeyMapping(new KeyMapping(
                 "key.dupe-trigger.dupe",
-                InputConstants.Type.KEYSYM,
-                GLFW.GLFW_KEY_RIGHT_ALT,
+                InputConstants.Type.KEYBOARD,
+                InputConstants.KEY_RALT,
                 DUPE_CATEGORY
         ));
 
