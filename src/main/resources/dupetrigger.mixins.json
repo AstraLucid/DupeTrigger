@@ -8,8 +8,10 @@
 		"ContainerMixin",
 		"DataComponentsMixin",
 		"ItemEntityMixin",
-		"GuiGraphicsExtractorMixin",
 		"ItemStackTooltipMixin"
+	],
+	"client": [
+		"GuiGraphicsExtractorMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
